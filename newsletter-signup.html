@@ -104,6 +104,16 @@
   .cta-note{font-size:13px; color:#65736d}
   .cta-note a{color:var(--green); font-weight:600; text-decoration:underline}
 
+  .video-wrap{margin-top:34px}
+  .video-wrap > small{
+    font-size:10px; letter-spacing:.14em; font-weight:700; color:var(--gold);
+    text-transform:uppercase; display:block; margin-bottom:12px;
+  }
+  .video-wrap video{
+    width:100%; max-width:640px; display:block; border-radius:12px;
+    box-shadow:0 18px 45px #17372c1f; background:var(--navy);
+  }
+
   .contact{
     margin-top:38px; padding-top:30px; border-top:1px solid var(--rule);
     display:grid; grid-template-columns:auto 1fr; gap:18px; align-items:start;
@@ -184,6 +194,14 @@
         REGISTER NOW &rarr;
       </a>
       <span class="cta-note">Opens the FrontSteps portal at <a href="https://twinchimneyshoa.frontsteps.com/users/sign_in" target="_blank" rel="noopener">twinchimneyshoa.frontsteps.com</a></span>
+    </div>
+
+    <div class="video-wrap">
+      <small>Walkthrough</small>
+      <video controls preload="metadata" playsinline>
+        <source src="/assets/frontsteps-signup-walkthrough.mp4" type="video/mp4">
+        Your browser doesn't support embedded video — you can still use the REGISTER NOW button above.
+      </video>
     </div>
 
     <div class="contact">
