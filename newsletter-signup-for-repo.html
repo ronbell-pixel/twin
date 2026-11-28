@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sign up for the Twin Chimneys monthly resident e-newsletter through the FrontSteps portal.">
+<title>Twin Chimneys Newsletter Sign-Up</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:wght@500;600;700&display=swap">
+<style>
+  :root{
+    --mint:#e9f3ee; --lime:#cddd86; --coral:#df765b; --navy:#102b25;
+    --ink:#16342d; --green:#174b3b; --cream:#f7f3ea; --gold:#c69b54;
+    --bg:#fffdfa; --card:#ffffff; --rule:#ddd8cf;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 'DM Sans',sans-serif;
+  }
+  a{color:inherit}
+  header{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:22px max(6vw,calc((100vw - 1180px)/2));
+    background:var(--bg); border-bottom:1px solid var(--rule);
+  }
+  .logo{display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--ink)}
+  .logo i{
+    font-style:normal; width:40px; height:40px; border-radius:999px;
+    border:1px solid var(--gold); display:flex; align-items:center; justify-content:center;
+    font:600 15px Newsreader,serif; color:var(--gold);
+  }
+  .logo b{display:block; font:600 17px Newsreader,serif}
+  .logo small{display:block; font-size:10px; letter-spacing:.1em; color:#65736d}
+  .back{
+    font-size:13px; font-weight:600; text-decoration:none; color:var(--green);
+    display:flex; align-items:center; gap:6px;
+  }
+  main{padding:0 max(6vw,calc((100vw - 1180px)/2))}
+
+  .hero{
+    max-width:1180px; margin:0 auto; padding:70px 0 40px;
+    display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center;
+  }
+  .hero small{
+    font-size:10px; letter-spacing:.14em; font-weight:700; color:var(--gold);
+    text-transform:uppercase;
+  }
+  .hero h1{
+    font:600 clamp(2.1rem,4vw,3.1rem)/1.15 Newsreader,serif; margin:.3em 0 .4em;
+    text-wrap:balance; color:var(--navy);
+  }
+  .hero p{font-size:16px; color:#3c4c46; max-width:46ch}
+
+  .badge-art{
+    background:linear-gradient(135deg,var(--green),var(--navy));
+    border-radius:16px; padding:34px; color:white; position:relative; overflow:hidden;
+  }
+  .badge-art::after{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(circle at 80% 20%, #ffffff22, transparent 55%);
+  }
+  .badge-art .count{font:600 3.2rem Newsreader,serif; position:relative}
+  .badge-art .count small{display:block; font:700 11px 'DM Sans',sans-serif; letter-spacing:.12em; color:var(--lime); margin-top:6px}
+  .badge-art ul{list-style:none; margin:22px 0 0; padding:18px 0 0; border-top:1px solid #ffffff2e; position:relative}
+  .badge-art li{font-size:14px; padding:6px 0; color:#e7efe9}
+  .badge-art li b{color:var(--lime); font-weight:700; margin-right:6px}
+
+  .card{
+    max-width:1180px; margin:0 auto 70px; background:var(--card);
+    border:1px solid var(--rule); border-radius:16px;
+    box-shadow:0 18px 50px #17372c14;
+    padding:48px clamp(24px,5vw,56px);
+  }
+  .card > small{
+    font-size:10px; letter-spacing:.14em; font-weight:700; color:var(--gold);
+    text-transform:uppercase;
+  }
+  .card h2{font:600 1.6rem Newsreader,serif; margin:.35em 0 1.1em; color:var(--navy)}
+
+  .steps{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--rule); border:1px solid var(--rule); border-radius:12px;
+    overflow:hidden; margin-bottom:38px;
+  }
+  .step{background:var(--cream); padding:28px 24px}
+  .step span{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:30px; height:30px; border-radius:999px; background:var(--green); color:white;
+    font:700 13px 'DM Sans',sans-serif; margin-bottom:14px;
+  }
+  .step b{display:block; font:600 17px Newsreader,serif; margin-bottom:4px; color:var(--navy)}
+  .step p{margin:0; font-size:14px; color:#4a5a54}
+
+  .cta-row{display:flex; align-items:center; gap:22px; flex-wrap:wrap; margin-bottom:10px}
+  .register{
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--green); color:white; text-decoration:none;
+    font:700 15px 'DM Sans',sans-serif; letter-spacing:.02em;
+    padding:17px 30px; border-radius:999px;
+    box-shadow:0 14px 30px #17372c33; transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .register:hover{transform:translateY(-2px); box-shadow:0 18px 38px #17372c40}
+  .cta-note{font-size:13px; color:#65736d}
+  .cta-note a{color:var(--green); font-weight:600; text-decoration:underline}
+
+  .video-wrap{margin-top:34px}
+  .video-wrap > small{
+    font-size:10px; letter-spacing:.14em; font-weight:700; color:var(--gold);
+    text-transform:uppercase; display:block; margin-bottom:12px;
+  }
+  .video-wrap video{
+    width:100%; max-width:640px; display:block; border-radius:12px;
+    box-shadow:0 18px 45px #17372c1f; background:var(--navy);
+  }
+
+  .contact{
+    margin-top:38px; padding-top:30px; border-top:1px solid var(--rule);
+    display:grid; grid-template-columns:auto 1fr; gap:18px; align-items:start;
+  }
+  .contact small{
+    font-size:10px; letter-spacing:.14em; font-weight:700; color:var(--gold);
+    text-transform:uppercase; display:block; margin-bottom:6px;
+  }
+  .contact p{margin:2px 0; font-size:14px; color:#3c4c46}
+  .contact a{font-weight:700; color:var(--navy); text-decoration:none; border-bottom:1px solid var(--gold)}
+
+  footer{
+    padding:26px max(6vw,calc((100vw - 1180px)/2)) 44px; text-align:center;
+    font-size:12px; color:#8a948e;
+  }
+  footer a{color:var(--green); text-decoration:none; font-weight:600}
+
+  @media (max-width:880px){
+    .hero{grid-template-columns:1fr; padding-top:40px}
+    .steps{grid-template-columns:1fr}
+    .contact{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="/">
+    <i>TC</i>
+    <span><b>Twin Chimneys</b><small>O'FALLON, MISSOURI</small></span>
+  </a>
+  <a class="back" href="/">&larr; Back to Twin Chimneys</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <small>Resident E-Newsletter</small>
+      <h1>Never miss what's happening in the neighborhood.</h1>
+      <p>With over 800 houses in our Twin Chimneys community, it can be hard to keep up with
+      what's happening! To help with that, our Board puts out a monthly e-newsletter, just for
+      residents.</p>
+    </div>
+    <div class="badge-art">
+      <div class="count">800<small>HOMES IN THE COMMUNITY</small></div>
+      <ul>
+        <li><b>&bull;</b>One email, once a month</li>
+        <li><b>&bull;</b>Straight from the Board</li>
+        <li><b>&bull;</b>Delivered through FrontSteps</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <small>How to sign up</small>
+    <h2>Sign-up is easy through the FrontSteps portal</h2>
+
+    <div class="steps">
+      <div class="step">
+        <span>1</span>
+        <b>Click REGISTER NOW</b>
+        <p>The button below opens the FrontSteps resident portal in a new tab.</p>
+      </div>
+      <div class="step">
+        <span>2</span>
+        <b>Enter your info</b>
+        <p>Fill in your details so the Board can add you to the mailing list.</p>
+      </div>
+      <div class="step">
+        <span>3</span>
+        <b>Submit</b>
+        <p>That's it — you're set to receive the monthly newsletter.</p>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a class="register" href="https://twinchimneyshoa.frontsteps.com/users/sign_in" target="_blank" rel="noopener">
+        REGISTER NOW &rarr;
+      </a>
+      <span class="cta-note">Opens the FrontSteps portal at <a href="https://twinchimneyshoa.frontsteps.com/users/sign_in" target="_blank" rel="noopener">twinchimneyshoa.frontsteps.com</a></span>
+    </div>
+
+    <div class="video-wrap">
+      <small>Walkthrough</small>
+      <video controls preload="metadata" playsinline>
+        <source src="/assets/frontsteps-signup-walkthrough.mp4" type="video/mp4">
+        Your browser doesn't support embedded video — you can still use the REGISTER NOW button above.
+      </video>
+    </div>
+
+    <div class="contact">
+      <small>Questions? Problems?</small>
+      <p>
+        Call the office at <a href="tel:6369785540">(636) 978-5540</a><br>
+        or DNI, our management company, at <a href="tel:3145760700">(314) 576-0700 x202</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="/">&larr; Back to the Twin Chimneys home page</a>
+</footer>
+
+</body>
+</html>
